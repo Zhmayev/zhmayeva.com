@@ -56,6 +56,7 @@ jobs:
         with: 
           name: site 
           path: ./_site
+          retention-days: 1 # Deletes automatically after 1 days
 
   # Deployment job
   # deploy:
